@@ -1,6 +1,6 @@
   async function fetchApiData() {
     try {
-      const response = await fetch("https://explorer.zent.cash/api/getinfo");
+      const response = await fetch("https://superblockchain.zapto.org/api/ztc/getinfo");
       if (!response.ok) throw new Error("Error en la API");
       const data = await response.json();
       return data; 
